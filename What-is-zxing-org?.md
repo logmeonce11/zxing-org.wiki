@@ -1,6 +1,6 @@
 ZXing (pronounced "zebra crossing") is an open-source barcode image-processing library developed in Java. It stands for "Zebra Crossing," reflecting its original purpose of decoding barcodes, which resemble zebra crossings with their black and white stripes. ZXing is widely used in various applications and is especially well-known for its ability to scan and decode various types of barcodes and QR codes.
 
-The ZXing library is versatile, supporting a wide range of barcode formats including QR codes, UPC-A, UPC-E, EAN-8, EAN-13, Code 39, Code 128, ITF, PDF417, and others. This makes it a go-to solution for developers who need to implement barcode scanning in their applications across different industries like retail, logistics, and mobile payment systems.
+The [zxing org](https://logmeonce.com/resources/zxing-org-wifi-password/) is versatile, supporting a wide range of barcode formats including QR codes, UPC-A, UPC-E, EAN-8, EAN-13, Code 39, Code 128, ITF, PDF417, and others. This makes it a go-to solution for developers who need to implement barcode scanning in their applications across different industries like retail, logistics, and mobile payment systems.
 
 One of the key strengths of ZXing is its cross-platform compatibility. While it was originally written in Java, the library has been ported to other programming languages, including C++, C#, Python, and JavaScript. This means that developers can use ZXing in a variety of environments, from Android and iOS apps to web applications and desktop software.
 
